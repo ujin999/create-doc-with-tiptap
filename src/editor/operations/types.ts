@@ -22,7 +22,7 @@ export interface MoveBlockOperation {
 
   blockId: BlockId
 
-  parentId: BlockId | null
+  newParentId: BlockId | null
 
   index: number
 }
